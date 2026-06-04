@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raaid Rahim — Portfolio</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #0d1117;
+      --surface:  #161b22;
+      --border:   #30363d;
+      --accent:   #58a6ff;
+      --accent2:  #3fb950;
+      --text:     #e6edf3;
+      --muted:    #8b949e;
+      --tag-bg:   #1f2a3a;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg);
+      background-image:
+        radial-gradient(ellipse at 20% 50%, rgba(88, 166, 255, 0.06) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(63, 185, 80, 0.05) 0%, transparent 50%);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text);
+      padding: 2rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem 2.8rem;
+      max-width: 480px;
+      width: 100%;
+      box-shadow:
+        0 0 0 1px rgba(88, 166, 255, 0.08),
+        0 16px 48px rgba(0, 0, 0, 0.5);
+      animation: fadeUp 0.5s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Avatar */
+    .avatar-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.4rem;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #1f6feb 0%, #3fb950 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -1px;
+      box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--border);
+      user-select: none;
+    }
+
+    /* Name & role */
+    .name {
+      text-align: center;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.3px;
+    }
+
+    .role {
+      text-align: center;
+      font-size: 0.92rem;
+      color: var(--accent);
+      margin-top: 0.3rem;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+    }
+
+    /* Divider */
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 1.6rem 0;
+    }
+
+    /* Skills */
+    .section-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      background: var(--tag-bg);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.28rem 0.75rem;
+      border-radius: 20px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .tag:hover {
+      border-color: var(--accent);
+      background: rgba(88, 166, 255, 0.1);
+    }
+
+    /* Fun fact */
+    .fact {
+      margin-top: 1.6rem;
+      background: rgba(63, 185, 80, 0.07);
+      border: 1px solid rgba(63, 185, 80, 0.25);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      font-size: 0.875rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .fact::before {
+      content: "⚡ ";
+      color: var(--accent2);
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      margin-top: 1.8rem;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .footer span {
+      color: #ef4444;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar-wrap">
+      <div class="avatar">RR</div>
+    </div>
+
+    <h1 class="name">Raaid Rahim</h1>
+    <p class="role">Inspector of Work (Mechanical)</p>
+
+    <hr class="divider" />
+
+    <p class="section-label">Kemahiran</p>
+    <div class="tags">
+      <span class="tag">Linux</span>
+      <span class="tag">Git</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Python</span>
+    </div>
+
+    <div class="fact">Saya suka main Monster Hunter</div>
+
+    <p class="footer">Dibina dengan <span>♥</span> &mdash; 2026</p>
+  </div>
+</body>
+</html>
